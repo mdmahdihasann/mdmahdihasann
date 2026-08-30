@@ -59,26 +59,6 @@ I enjoy learning new technologies, solving challenging problems, and turning ide
 
 ---
 
-## 📌 Featured Projects
-
-### 🏥 Sheikh Russel Discharge Management
-
-A hospital discharge management system designed to manage patient discharge records, permissions, dashboards, printing, and data management.
-
-**Built with:**  
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Ant Design`
-
----
-
-### 🛒 E-commerce Applications
-
-Modern e-commerce solutions with responsive interfaces, product management, API integration, and optimized user experiences.
-
-**Built with:**  
-`React.js` `Next.js` `TypeScript` `Tailwind CSS` `WooCommerce`
-
----
-
 ## 🌱 Currently Learning
 
 ```text
