@@ -1,6 +1,6 @@
 # Hi, I'm Mahdi Hasan Sojibe 👋
 <p align="center">
-  <img src="./Banner.png" alt="Mahdi Hasan Sojibe - Frontend Developer" width="100%">
+  <img src="./banners.png" alt="Mahdi Hasan Sojibe - Frontend Developer" width="100%">
 </p>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mdmahdihasann)
