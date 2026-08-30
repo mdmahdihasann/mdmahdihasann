@@ -1,7 +1,7 @@
 # Hi, I'm Mahdi Hasan Sojibe 👋
 <p align="center">
   <img 
-    src="./banner.png" 
+    src="banner.png" 
     alt="Mahdi Hasan Sojibe - Frontend Developer"
     width="100%"
   />
