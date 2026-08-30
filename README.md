@@ -3,6 +3,8 @@
   <img src="./Banner.png" alt="Mahdi Hasan Sojibe - Frontend Developer" width="100%">
 </p>
 
+![Profile Views](https://komarev.com/ghpvc/?username=mdmahdihasann)
+
 ### Frontend Developer | React.js | Next.js | TypeScript
 
 <p>
