@@ -1,108 +1,91 @@
 # Hi, I'm Mahdi Hasan Sojibe 👋
 
-### 👨‍💻 Frontend Developer | React.js | Next.js | TypeScript
+### Frontend Developer | React.js | Next.js | TypeScript
 
 <p>
-🚀 Building modern and responsive web applications<br>
-⚛️ Passionate about React.js & Next.js<br>
-🧩 Love creating clean and reusable UI components<br>
-🌱 Continuously learning and improving my development skills
+  I build modern, responsive, and user-friendly web applications.
+  <br />
+  Passionate about clean code, great UI, and solving real-world problems.
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a Frontend Developer with 4+ years of experience building modern, responsive, and user-friendly websites and web applications.
+I'm a Frontend Developer with 4+ years of experience in web development.
 
-I primarily work with **React.js, Next.js, JavaScript, TypeScript, HTML, CSS, and Tailwind CSS**. I also have professional experience working with **WordPress and WooCommerce**.
+I specialize in building modern and responsive web applications using **React.js, Next.js, TypeScript, JavaScript, HTML, CSS, and Tailwind CSS**.
 
-I enjoy solving real-world problems, creating clean and maintainable code, and turning ideas and designs into functional digital products.
+I also have professional experience with **WordPress, WooCommerce, Elementor, and Bricks Builder**, developing custom websites and e-commerce solutions.
 
-Currently, I'm expanding my skills toward **Full Stack Development**, working with technologies such as **Node.js, PostgreSQL, Prisma, and REST APIs**.
+Currently, I'm expanding my skills toward **Full Stack Development**, working with **Node.js, PostgreSQL, Prisma, and REST APIs**.
+
+I enjoy learning new technologies, solving challenging problems, and turning ideas into clean and functional digital products.
 
 ---
 
-## 👨‍💻 Skills & Experience
+## 💻 Tech Stack
 
 ### Frontend
 
-✅ HTML5 / CSS3  
-✅ JavaScript  
-✅ TypeScript  
-✅ React.js  
-✅ Next.js  
-✅ Tailwind CSS  
-✅ Bootstrap  
-✅ Ant Design  
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
+</p>
 
 ### Backend & Database
 
-✅ Node.js  
-✅ PHP  
-✅ PostgreSQL  
-✅ Prisma  
-✅ REST API  
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,postgres,prisma" />
+</p>
 
-### CMS & E-commerce
+### CMS & Tools
 
-✅ WordPress  
-✅ WooCommerce  
-✅ Elementor  
-✅ Bricks Builder  
-
-### Tools
-
-✅ Git / GitHub  
-✅ VS Code  
-✅ Figma  
+<p>
+  <img src="https://skillicons.dev/icons?i=wordpress,git,github,vscode,figma" />
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ What I Do
+
+- 🚀 Build modern React & Next.js applications
+- 🎨 Create responsive and reusable UI components
+- ⚡ Develop fast and user-friendly websites
+- 🔌 Integrate REST APIs and third-party services
+- 🗄️ Work with PostgreSQL and Prisma
+- 🛒 Develop WordPress & WooCommerce websites
+- 📱 Build cross-platform mobile applications
+- 🧹 Write clean, maintainable, and scalable code
+
+---
+
+## 📌 Featured Projects
 
 ### 🏥 Sheikh Russel Discharge Management
 
-Hospital discharge management system built with modern web technologies.
+A hospital discharge management system designed to manage patient discharge records, permissions, dashboards, printing, and data management.
 
-**Tech:** Next.js · TypeScript · PostgreSQL · Prisma · Ant Design
-
-### 🏙️ Bhola Sheba
-
-Mobile application providing useful local services and information.
-
-**Tech:** React Native · Expo · TypeScript
-
-### 🛒 E-commerce Projects
-
-Modern e-commerce websites and applications with responsive UI, product management, and API integrations.
-
-**Tech:** React.js · Next.js · TypeScript · Tailwind CSS · WooCommerce
+**Built with:**  
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Ant Design`
 
 ---
 
-## 📊 GitHub Stats
+### 🛒 E-commerce Applications
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent)
+Modern e-commerce solutions with responsive interfaces, product management, API integration, and optimized user experiences.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent)
-
----
-
-## ☕ Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-black?style=for-the-badge&logo=google-chrome)](YOUR_PORTFOLIO_URL)
-
-[![Facebook](https://img.shields.io/badge/Facebook-Profile-blue?style=for-the-badge&logo=facebook)](YOUR_FACEBOOK_URL)
+**Built with:**  
+`React.js` `Next.js` `TypeScript` `Tailwind CSS` `WooCommerce`
 
 ---
 
-## 📧 For Business Inquiries
+## 🌱 Currently Learning
 
-📩 **YOUR_EMAIL@gmail.com**
-
----
-
-### 💡 Always Learning. Always Building. 🚀
+```text
+Advanced Next.js
+TypeScript
+Node.js
+PostgreSQL
+Prisma
+Full Stack Development
+AI Engineering
