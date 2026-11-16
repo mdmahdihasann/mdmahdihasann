@@ -5,7 +5,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mdmahdihasann)
 
-### Frontend Developer | React.js | Next.js | TypeScript
+### Front-end & WordPress Developer | React.js | Next.js | TypeScript | Bricks Builder | Elementor 
 
 <p>
   I build modern, responsive, and user-friendly web applications.
