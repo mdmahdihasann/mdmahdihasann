@@ -34,7 +34,7 @@ I enjoy learning new technologies, solving challenging problems, and turning ide
 ### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,elementor,bricks-builder" />
 </p>
 
 ### Backend & Database
