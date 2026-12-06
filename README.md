@@ -40,7 +40,7 @@ I enjoy learning new technologies, solving challenging problems, and turning ide
 ### Backend & Database
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma,laravel" />
 </p>
 
 ### CMS & Tools
