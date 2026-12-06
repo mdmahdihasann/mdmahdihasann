@@ -39,9 +39,10 @@ I enjoy learning new technologies, solving challenging problems, and turning ide
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&perline=8" alt="Development Skills" />
 
   <img src="https://cdn.simpleicons.org/elementor/92003B" width="48" height="48" alt="Elementor" />
-  <img src="https://cdn.simpleicons.org/divi/8BC34A" width="48" height="48" alt="Divi Builder" />
-  <img src="https://cdn.simpleicons.org/wordpress/21759B" width="48" height="48" alt="WordPress Gutenberg" />
+  <img src="https://cdn.simpleicons.org/bricks/FFD700" width="48" height="48" alt="Bricks Builder" />
+  <img src="https://cdn.simpleicons.org/wordpress/21759B" width="48" height="48" alt="WordPress" />
 </div>
+
 
 </p>
 
